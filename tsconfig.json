@@ -1,0 +1,22 @@
+{
+  "compilerOptions": {
+    "target": "ES2020",
+    "module": "commonjs",
+    
+    // FIX 1: Thêm DOM để hiểu các thẻ HTML (sửa lỗi HTMLImageElement)
+    "lib": ["ES2020", "DOM", "DOM.Iterable"],
+    
+    "outDir": "./dist",
+    "rootDir": "./",
+    "strict": true,
+    "esModuleInterop": true,
+    "skipLibCheck": true,
+    "forceConsistentCasingInFileNames": true,
+    "resolveJsonModule": true,
+    
+    // FIX 2: Đổi 'node' thành 'bundler' để tắt cảnh báo lỗi thời
+    "moduleResolution": "bundler"
+  },
+  "include": ["**/*.ts"],
+  "exclude": ["node_modules", "dist", "target"]
+}
